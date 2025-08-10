@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>AccountTrigger</members>
+        <members>ContactTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>AccountController</members>
+        <members>MyClass</members>
+        <members>UtilityClass</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>MyPage</members>
+        <name>ApexPage</name>
+    </types>
+    <types>
+        <members>MyLayout</members>
+        <name>Layout</name>
+    </types>
+    <version>59.0</version>
+</Package>
